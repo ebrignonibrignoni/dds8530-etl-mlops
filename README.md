@@ -115,10 +115,6 @@ The Grafana dashboard tracks request rate, p95 prediction latency, error rate an
 
 Data note: the source data is synthetic and generated with a fixed seed (8530) so every run is reproducible.
 
-## Academic context
-
-Built by C. Elizabeth Brignoni Brignoni as part of doctoral coursework (DDS-8530 Big Data Integration, National University, PhD in Technology Management, Data Science Specialization).
-
 ## About the author
 
 C. Elizabeth Brignoni Brignoni, PhD student in Technology Management (Data Science Specialization) at National University and construction project manager with 12+ years in federal and commercial work. Portfolio: [c-elizabeth-brignoni.netlify.app](https://c-elizabeth-brignoni.netlify.app) | [LinkedIn](https://www.linkedin.com/in/c-brignoni-brignoni-47a58b246)
