@@ -1,6 +1,17 @@
-# Scalable ETL and MLOps Pipeline: Order Profitability
+# Order Profitability: Scalable ETL and MLOps Pipeline
 
-DDS-8530 Big Data Integration, Week 5. Author: C. Elizabeth Brignoni Brignoni.
+**From four messy source systems to a monitored, production-style prediction API**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Dask](https://img.shields.io/badge/Dask-FC6E6B?style=flat-square) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**Business question:** which orders will be profitable, and can the answer be served reliably to the business in real time?
+
+## At a glance
+
+- Extracts **100,500** orders, 5,000 customers, 20,000 reviews and live FX rates from CSV, SQL, REST and JSON sources
+- Cleans and engineers features in parallel with Dask, then loads **98,800** curated rows to a SQL warehouse
+- Tracks experiments and registers the best model in MLflow: **0.960 ROC AUC**, 0.906 accuracy vs. a 0.747 baseline
+- Serves predictions through a Flask REST API with Prometheus metrics and a Grafana dashboard, orchestrated daily by Airflow
 
 An end-to-end pipeline that extracts retail order data from four sources, cleans and transforms it in parallel with Dask, loads it into a relational warehouse with SQLAlchemy, trains and tracks a profitability classifier with scikit-learn and MLflow, serves the model through a Flask REST API, and automates the whole flow with Apache Airflow and GitHub Actions. The API exposes Prometheus metrics for real-time monitoring in Grafana.
 
@@ -103,6 +114,10 @@ The Grafana dashboard tracks request rate, p95 prediction latency, error rate an
 | `DASK_PARTITIONS` | `4` | Parallelism for the transform |
 
 Data note: the source data is synthetic and generated with a fixed seed (8530) so every run is reproducible.
+
+## Academic context
+
+Built by C. Elizabeth Brignoni Brignoni as part of doctoral coursework (DDS-8530 Big Data Integration, National University, PhD in Technology Management, Data Science Specialization).
 
 ## About the author
 
