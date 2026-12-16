@@ -16,7 +16,7 @@ default_args = {"owner": "ebrignoni", "retries": 2, "retry_delay": timedelta(min
 
 
 @dag(dag_id="etl_mlops_pipeline", schedule="@daily", start_date=datetime(2026, 11, 1),
-     catchup=False, default_args=default_args, tags=["dds8530", "etl", "mlops"])
+     catchup=False, default_args=default_args, tags=["etl", "mlops"])
 def etl_mlops_pipeline():
 
     @task
